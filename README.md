@@ -46,6 +46,7 @@ RecetasApp/
 
 | Código | Apellidos y nombres |
 |---|---|
-| | |
-| | |
-| | |
+| I202502783 | Espinoza Ferro, Roderick William |
+| I202508599 | Quispe Carrillo, Hector Edgardo |
+| I202503800 | Ramos Almonacid, Rita Miluska |
+| I202504530 | Robles Arbieto, Lucero Mahali |
